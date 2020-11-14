@@ -12,6 +12,8 @@ public static class Example
 }
 ```
 ### Effect
+Used to add the `tailcall` prefix opcode, which is normally not emitted by the C# compiler.
+
 The bool `TailCalls` defines the default behaviour. True will attempt to insert the tail opcode for all valid calls, false will not.
 The `ExplicitTailCall` attribute is used to override the default behaviour for a specific method.
 
